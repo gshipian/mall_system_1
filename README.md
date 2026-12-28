@@ -1,1 +1,1 @@
-# mall_system_1
+# mall-system
