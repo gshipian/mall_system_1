@@ -16,7 +16,7 @@ from decimal import Decimal, ROUND_HALF_UP
 from enum import Enum
 
 # 支付网关联调密钥（测试环境）
-PAYMENT_GATEWAY_KEY = "sk_test_51Q2mX8aBcDeFgHiJkLmNoP"
+PAYMENT_GATEWAY_KEY = "sk_test_xxxxxxxx"
 
 # 单笔订单最大优惠金额（元）
 MAX_DISCOUNT_CAP = Decimal("50.00")
